@@ -1,5 +1,5 @@
 # USD/THB Forecasting
-**Chetsada Phummee** | Academic project
+**Chetsada Phummee** | Academic project for 2945351 Data Analysis and Econometrics Workshop
 
 Can statistical, machine learning or neural models forecast the USD/THB rate 1, 5 and 20 trading days ahead better than assuming it will not change?
 
