@@ -13,3 +13,4 @@ transformers>=4.41,<5
 timesfm[torch]==2.0.2
 nbformat>=5.10,<6
 ipykernel>=6
+statsmodels
